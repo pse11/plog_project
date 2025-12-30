@@ -1,0 +1,13 @@
+.metadata/
+bin/
+build/
+target/
+.gradle/
+*.class
+*.log
+.settings/
+.project
+.classpath
+node_modules/
+dist/
+.DS_Store
